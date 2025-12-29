@@ -1,0 +1,5 @@
+{
+  "name": "Convertidor Económico Chileno",
+  "description": "Una aplicación profesional para convertir valores entre Pesos Chilenos (CLP), Dólar (USD), Unidad de Fomento (UF) y Unidad Tributaria Mensual (UTM) con datos actualizados vía Google Search.",
+  "requestFramePermissions": []
+}
